@@ -1,5 +1,6 @@
 # the Purpose of the game : 
 Let your computer play the automatic game and then play it manually, in the manual game your goal is to beat the computer's algorithm and win by a quick calculation
+The user is also given the opportunity to compete with players on the server for more details about the login and operation methods in SQL DB Game page .
 
 # Players:
 In the game, there are 5 types of players built, by the user option to choose a new player (insert his own new image)
