@@ -12,9 +12,7 @@ How to connect to the server :
 
 ![חיבור לסרבר](https://user-images.githubusercontent.com/54840897/72891189-5d2f9700-3d1c-11ea-9e1f-f6a76b937f44.PNG)
 
-## Example IDs that can be inserted into the server : 
-- 315660720
-- 205380215 
+
 
 ## Date table
 The game has two tables one global and one personal and it represents the player's highs
