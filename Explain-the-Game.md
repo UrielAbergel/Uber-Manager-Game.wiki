@@ -9,9 +9,11 @@ Each player has the option to move to a nearby intersection by clicking a mouse
 ![כחדשכחשדמגךשדגמךגשך](https://user-images.githubusercontent.com/54840897/72681987-8e685700-3ad1-11ea-9d16-e8ba627dd9b9.PNG)
 
 # Fruits:
-The fruits that the player has to eat, in the game there are two types of fruit, in the game, every fruit is represented as the fuel that the vehicle must collect
+The fruits that the player has to eat, in the game there are two types of fruit, in the game, every fruit is represented as a person that the vehicle must collect
 
-![דלק](https://user-images.githubusercontent.com/54840897/72682023-cb344e00-3ad1-11ea-92e5-7f31bcb999f0.PNG)
+![person](https://user-images.githubusercontent.com/54840897/76093033-07136c00-5fc9-11ea-9e02-9f2f0873eaa4.PNG)
+
+
 ### The built-in Fruits:
 
 
